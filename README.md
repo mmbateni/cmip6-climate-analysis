@@ -29,8 +29,10 @@ Rscript tests/test_methods.R
 Rscript run_analysis.R demo
 ```
 
-The demo generates synthetic daily records for Kerman and Zahedan, covering the complete time periods and model/scenario combinations. It writes results to `outputs/demo/`. A full run for all 12 stations uses real data and writes to `outputs/research/` instead. The included GitHub Actions workflow is configured to run method tests and the demo on pushes and pull requests.
-## Run the research analyses
+The demo generates synthetic daily records for Kerman and Zahedan, covering the complete time periods and model/scenario combinations. It writes results to `outputs/demo/`. A full run for all 12 stations uses real data and writes to `outputs/research/` instead.
+
+GitHub Actions automatically executes statistical method tests and the complete synthetic workflow on every push and pull request. The tests evaluate numerical accuracy, statistical properties, bias correction, trend detection, model selection and GEV return-level calculations.
+
 
 1. Obtain authorized station observations and the required climate-model outputs. See [data instructions](data/README.md).
 2. Prepare the two station-level daily CSVs in `data/raw/` using the specified schema. An optional NetCDF helper is supplied for regular gridded daily inputs.
