@@ -1,0 +1,14 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+.DS_Store
+/data/raw/*
+!/data/raw/.gitkeep
+/data/demo/
+/outputs/
+*.nc
+*.nc4
+*.grib
+*.grib2
