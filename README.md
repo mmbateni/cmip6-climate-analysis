@@ -96,4 +96,3 @@ Each run saves R/package versions and selected settings in `run_info.txt`. The p
 
 Station observations are not redistributed here. Study 2 states that data are available on reasonable request. Climate-model data are available from their respective providers subject to their terms. Cite both relevant papers and the dataset providers when using these workflows. See `CITATION.bib` for BibTeX entries.
 
-No software license is assigned by this reconstruction. Before public release, the repository owner should confirm rights to the code and choose a license (for example, MIT if appropriate). Do not commit copyrighted papers or station records without permission. The included `.gitignore` keeps raw inputs, generated data, outputs and common large climate files out of Git by default.
