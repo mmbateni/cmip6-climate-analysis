@@ -96,5 +96,18 @@ Each run saves R/package versions and selected settings in `run_info.txt`. The p
 
 ## Data availability, citation and licensing
 
-Station observations are not redistributed here. Study 2 states that data are available on reasonable request. Climate-model data are available from their respective providers subject to their terms. Cite both relevant papers and the dataset providers when using these workflows. See `CITATION.bib` for BibTeX entries.
+## Data availability, citation and licensing
+
+The source code is licensed under the [MIT License](LICENSE).
+Station observations and climate model datasets are subject
+to their respective providers' terms and conditions.
+
+Station observations are not redistributed here. Study 2 states
+that data are available upon reasonable request. Climate-model
+data are available from their respective providers subject to
+their terms.
+
+When using these workflows, please cite both relevant publications
+and the corresponding dataset providers. See `CITATION.bib` for
+BibTeX entries.
 
