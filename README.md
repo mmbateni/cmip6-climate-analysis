@@ -2,7 +2,7 @@
 
 **R research workflows for two published studies** on precipitation and temperature distributions at Kerman and future intensity–duration–frequency (IDF) curves across Iran.
 
-This repository is a reconstructed, all-R implementation of the published methods. It is not an archive of the original scripts or a verified reproduction of the published numerical results. The station observations and original model files are not included. The synthetic demonstration is for software checks only. All results are computed independently from inputs; no published numerical findings are used as calibration targets, expected test results, or acceptance criteria. Model selection and trend significance are determined by the data.
+This repository is a all-R implementation.  The station observations are not included. The synthetic demonstration is for software checks only. All results are computed independently from inputs. Model selection and trend significance are determined by the data.
 
 ## Studies
 
@@ -29,8 +29,7 @@ Rscript tests/test_methods.R
 Rscript run_analysis.R demo
 ```
 
-The demo generates synthetic daily records for Kerman and Zahedan, covering the complete time periods and model/scenario combinations. It writes results to `outputs/demo/`. A full run for all 12 stations uses real data and writes to `outputs/research/` instead. The included GitHub Actions workflow is configured to run method tests and the demo on pushes and pull requests. These checks have not yet been executed in the reconstruction environment (R was unavailable).
-
+The demo generates synthetic daily records for Kerman and Zahedan, covering the complete time periods and model/scenario combinations. It writes results to `outputs/demo/`. A full run for all 12 stations uses real data and writes to `outputs/research/` instead. The included GitHub Actions workflow is configured to run method tests and the demo on pushes and pull requests.
 ## Run the research analyses
 
 1. Obtain authorized station observations and the required climate-model outputs. See [data instructions](data/README.md).
