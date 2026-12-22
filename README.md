@@ -1,5 +1,5 @@
 # CMIP6 climate projections and rainfall extremes in Iran
-
+[![R method checks](https://github.com/mmbateni/cmip6-climate-analysis/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/mmbateni/cmip6-climate-analysis/actions/workflows/check.yml)
 **R research workflows for two published studies** on precipitation and temperature distributions at Kerman and future intensity–duration–frequency (IDF) curves across Iran.
 
 This repository is a all-R implementation.  The station observations are not included. The synthetic demonstration is for software checks only. All results are computed independently from inputs. Model selection and trend significance are determined by the data.
